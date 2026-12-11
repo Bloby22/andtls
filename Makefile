@@ -1,6 +1,6 @@
 # Binary output name
 BINARY_NAME=andtls
-MAIN_PACKAGE=./cmd/andtls
+MAIN_PACKAGE=.
 BUILD_DIR=bin
 VERSION=1.0.0
 COMMIT=$(shell git rev-parse --short HEAD 2>/dev/null || echo "unknown")

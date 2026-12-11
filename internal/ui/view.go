@@ -8,8 +8,11 @@ import (
 	"github.com/Bloby22/andtls/internal/ui/components"
 )
 
-// AppVersion is the current semver release version string
-const AppVersion = "0.2.0"
+// AppVersion is the current semver release version string.
+// It is a var (not a const) so main can set it from the build metadata
+// injected via -ldflags (-X main.Version=...); the default matches the
+// current release (VERSION in the Makefile).
+var AppVersion = "1.0.0"
 
 // View renders the complete TUI dashboard layout or active modal
 func (m Model) View() string {

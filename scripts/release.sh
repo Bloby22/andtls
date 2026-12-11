@@ -3,9 +3,9 @@
 set -euo pipefail
 
 # Release cross-compilation automation script
-VERSION="${1:-0.1.0}"
+VERSION="${1:-1.0.0}"
 DIST_DIR="dist"
-MAIN_PKG="./cmd/andtls"
+MAIN_PKG="."
 COMMIT=$(git rev-parse --short HEAD 2>/dev/null || echo "unknown")
 BUILD_DATE=$(date -u +"%Y-%m-%dT%H:%M:%SZ")
 

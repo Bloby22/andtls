@@ -10,7 +10,7 @@ RED='\033[0;31m'
 NC='\033[0m' # No Color
 
 BINARY_NAME="andtls"
-MAIN_PKG="./cmd/andtls"
+MAIN_PKG="."
 VERSION="1.0.0"
 BUILD_DATE=$(date -u +"%Y-%m-%dT%H:%M:%SZ")
 COMMIT_HASH=$(git rev-parse --short HEAD 2>/dev/null || echo "unknown")
