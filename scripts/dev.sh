@@ -28,5 +28,5 @@ echo -e "${GREEN}✓ Code check passed${NC}"
 
 # Start development run
 echo -e "${BLUE}Starting andtls in development mode...${NC}"
-exec go run ./cmd/andtls
+exec go run .
 

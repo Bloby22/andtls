@@ -11,7 +11,7 @@
 
 ```
  ╭──────────────────────────────────────────────────────────────────────────────────────────╮
- │  📱 ANDTLS — Android Device Manager v0.2.0                                               │
+ │  📱 ANDTLS — Android Device Manager v1.0.0                                               │
  ╰──────────────────────────────────────────────────────────────────────────────────────────╯
 
   STATUS        SERIAL NUMBER             MODEL / NAME         BATTERY      TR-ID
@@ -160,7 +160,7 @@ go build -o andtls.exe .
 
 ### Run Directly via Go
 ```bash
-go run ./cmd/andtls
+go run .
 ```
 
 ### Run Tests

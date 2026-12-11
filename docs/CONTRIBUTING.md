@@ -36,7 +36,7 @@ make vet      # Run static analysis
 ### Project Structure
 
 ```
-cmd/andtls/        # CLI entry point
+main.go             # CLI entry point
 internal/
   adb/             # ADB client and output parsing
   app/             # Application lifecycle
